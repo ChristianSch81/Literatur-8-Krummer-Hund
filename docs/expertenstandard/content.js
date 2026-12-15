@@ -4,7 +4,7 @@ window.khEContent = {
       id: "grundlagen",
       nav: "Beobachten",
       title: "Station 1: Von der Beobachtung zum Figurenmerkmal",
-      focus: "Du trennst sichtbare Textsignale von deiner Deutung und formulierst Merkmale differenziert.",
+      focus: "Du trennst Beobachtung und Deutung und beschreibst Figurenmerkmale vorsichtig.",
       image: "../assets/img/motiv-aussen-innen.webp",
       goals: [
         "direkte und indirekte Figureninformationen unterscheiden",
@@ -48,7 +48,7 @@ window.khEContent = {
           keywords: ["beobachtung", "situation", "merkmal", "deutung", "wirkung", "beleg"],
           keywordMin: 4,
           sentenceMin: 4,
-          solution: "Eine tragfähige Herleitung nennt die konkrete Beobachtung, berücksichtigt ihren Kontext, deutet ihre Bedeutung und formuliert das Merkmal ohne unzulässige Verallgemeinerung."
+          solution: "Eine gute Herleitung nennt die Beobachtung, erklärt sie im Zusammenhang und leitet daraus das Merkmal ab, ohne zu verallgemeinern."
         }
       ]
     },
@@ -104,7 +104,7 @@ window.khEContent = {
       id: "daniel",
       nav: "Daniel",
       title: "Station 3: Widersprüche einer Hauptfigur untersuchen",
-      focus: "Du deutest Daniel nicht eindimensional, sondern verbindest Verletzlichkeit, Wut, Bindung und Verantwortung.",
+      focus: "Du zeigst Daniel mit seinen Widersprüchen: seiner Wut, seiner Verletzlichkeit, seinen Bindungen und seiner Verantwortung.",
       image: "../assets/img/motiv-daniel-ruecken.webp",
       goals: [
         "widersprüchliche Merkmale zusammenführen",
@@ -144,7 +144,7 @@ window.khEContent = {
           keywords: ["daniel", "wut", "verletz", "verlust", "ozzy", "angst", "zugleich", "zeigt"],
           keywordMin: 5,
           sentenceMin: 5,
-          solution: "Vermeide zwei unverbundene Eigenschaftslisten. Zeige stattdessen, wie Verlust oder Angst eine harte Reaktion mit auslösen können, ohne sie dadurch zu entschuldigen."
+          solution: "Zeige, wie Verlust oder Angst eine harte Reaktion auslösen können, ohne sie zu entschuldigen. Eine Liste unverbundener Eigenschaften reicht dafür nicht."
         }
       ]
     },
@@ -152,7 +152,7 @@ window.khEContent = {
       id: "beziehungen",
       nav: "Beziehungen",
       title: "Station 4: Figuren im Beziehungsnetz deuten",
-      focus: "Du analysierst, wie Figuren Daniel spiegeln, herausfordern oder zu einer neuen Sicht auf sich selbst zwingen.",
+      focus: "Du untersuchst, welche Rolle die anderen Figuren für Daniels Entwicklung spielen.",
       image: "../assets/img/motiv-freundschaft.webp",
       goals: [
         "Beziehungen als dynamisch beschreiben",
@@ -197,7 +197,7 @@ window.khEContent = {
           keywords: ["edgar", "daniel", "reaktion", "vertrauen", "verschweig", "folge", "spiegel"],
           keywordMin: 5,
           sentenceMin: 5,
-          solution: "Analysiere nicht nur Edgar. Zeige, wie seine Verletzung die Folgen von Daniels Verhalten sichtbar macht und dadurch Daniels Selbstwahrnehmung verändern kann."
+          solution: "Zeige, wie Edgars Verletzung die Folgen von Daniels Verhalten sichtbar macht und wie das Daniels Bild von sich selbst verändern kann. Edgar allein zu beschreiben reicht nicht."
         }
       ]
     },
@@ -245,7 +245,7 @@ window.khEContent = {
           keywords: ["trauer", "misstrau", "thomas", "daniel", "verlust", "verbindung", "deutung"],
           keywordMin: 4,
           sentenceMin: 4,
-          solution: "Der Übergang sollte zeigen, dass ein neuer Analyseaspekt aus dem vorherigen hervorgeht. Er darf Misstrauen erklären, ohne Daniels Verhalten pauschal zu rechtfertigen."
+          solution: "Der Übergang zeigt, wie der nächste Aspekt aus dem vorigen folgt. Er darf Daniels Misstrauen erklären, aber sein Verhalten nicht pauschal entschuldigen."
         }
       ]
     },
@@ -253,7 +253,7 @@ window.khEContent = {
       id: "schreibwerkstatt",
       nav: "Analyseatelier",
       title: "Station 6: Eine eigene Deutung ausarbeiten",
-      focus: "Du planst einen adressaten- und situationsgerechten Figurentext und überprüfst Perspektive, Belege und Wirkung.",
+      focus: "Du planst einen Figurentext, der zu Anlass und Empfänger passt, und prüfst Perspektive, Belege und Wirkung.",
       image: "../assets/img/motiv-skizzenbuch.webp",
       goals: [
         "eine tragfähige Leitidee entwickeln",
@@ -270,7 +270,7 @@ window.khEContent = {
       image: "../assets/img/motiv-ermittlung.webp",
       goals: [
         "Fachbegriffe sicher anwenden",
-        "analytische Schwächen diagnostizieren",
+        "Schwächen in Analysen erkennen",
         "differenzierte Urteile formulieren"
       ],
       quiz: true,
@@ -363,7 +363,7 @@ window.khEContent = {
           keywords: ["misstrau", "schutz", "isol", "daniel", "hinweis", "beziehung", "einerseits", "andererseits"],
           keywordMin: 6,
           sentenceMin: 6,
-          solution: "Behandle beide Thesen als mögliche Lesarten. Erkläre die jeweilige Belegwirkung und entscheide anschließend, wie Schutzfunktion und soziale Folgen zusammenhängen."
+          solution: "Nimm beide Thesen ernst. Erkläre, was für jede spricht, und entscheide dann, wie bei Daniel Schutz und Einsamkeit zusammenhängen."
         },
         {
           type: "text",
@@ -374,7 +374,7 @@ window.khEContent = {
           keywords: ["daniel", "beziehung", "edgar", "alina", "mutter", "thomas", "veränder", "vergleich"],
           keywordMin: 6,
           sentenceMin: 6,
-          solution: "Lege zuerst einen Vergleichsmaßstab fest, untersuche zwei Beziehungen daran und erkläre dann, weshalb eine Beziehung für Daniels Selbstbild oder Handeln besonders folgenreich ist."
+          solution: "Nenne zuerst, woran du die Beziehungen vergleichst, prüfe zwei Beziehungen daran und begründe, welche Daniels Bild von sich selbst oder sein Handeln am meisten verändert."
         }
       ]
     }
@@ -394,7 +394,7 @@ window.khEContent = {
     },
     brief: {
       label: "Reflektierender Brief",
-      situation: "Daniel schreibt Edgar, um den Vertrauensbruch nicht nur zu entschuldigen, sondern dessen Ursachen und Folgen ehrlich zu untersuchen.",
+      situation: "Daniel schreibt Edgar, um sich für den Vertrauensbruch zu entschuldigen und ehrlich zu benennen, wie es dazu kam und was er damit angerichtet hat.",
       features: [
         "Ort, Datum und persönliche Anrede",
         "klarer Anlass",

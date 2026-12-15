@@ -103,7 +103,7 @@ window.khRContent = {
       id: "email",
       nav: "E-Mail",
       title: "Station 3: Eine persönliche E-Mail gestalten",
-      focus: "Du schreibst knapp gegliedert, sprichst Alina direkt an und machst Daniels Absicht erkennbar.",
+      focus: "Du schreibst in kurzen Absätzen, sprichst Alina direkt an und machst klar, was Daniel von ihr will.",
       image: "../assets/img/motiv-zwei-perspektiven.webp",
       goals: [
         "Adressfelder und Betreff funktional nutzen",
@@ -218,7 +218,7 @@ window.khRContent = {
       id: "tagebuch",
       nav: "Tagebuch",
       title: "Station 5: Einen inneren Konflikt hörbar machen",
-      focus: "Du formulierst Daniels Gedanken unmittelbar und lässt Widersprüche zu, ohne einen äußeren Empfänger anzuschreiben.",
+      focus: "Du hältst Daniels Gedanken direkt fest und lässt Widersprüche stehen. Einen Empfänger gibt es nicht.",
       image: "../assets/img/motiv-wut-ruhe.webp",
       goals: [
         "Ich-Perspektive konsequent nutzen",
@@ -292,7 +292,7 @@ window.khRContent = {
       id: "test",
       nav: "Abschlusscheck",
       title: "Station 7: Schreibentscheidungen prüfen",
-      focus: "Du wendest Formwissen, Perspektivtreue und Textplanung auf neue Beispiele an.",
+      focus: "Du zeigst an neuen Beispielen, was du über Textformen, Perspektive und Planung weißt.",
       image: "../assets/img/motiv-wendepunkt.webp",
       goals: [
         "Schreibformen sicher unterscheiden",

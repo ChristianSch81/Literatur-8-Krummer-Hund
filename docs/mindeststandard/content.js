@@ -4,7 +4,7 @@ window.khMContent = {
       id: "operatoren",
       nav: "Arbeitsaufträge",
       title: "Station 1: Arbeitsaufträge entschlüsseln",
-      focus: "Du liest genau, was eine Aufgabe von dir erwartet, und planst die passende Antwort.",
+      focus: "Du liest genau, was eine Aufgabe von dir verlangt. Danach planst du deine Antwort.",
       image: "../assets/img/motiv-ermittlung.webp",
       goals: [
         "Aufgabenwörter sicher unterscheiden",
@@ -43,7 +43,7 @@ window.khMContent = {
         {
           type: "text",
           title: "Vom Beispiel zur Erklärung",
-          prompt: "Formuliere drei Sätze dazu, warum ein einzelnes Verhalten noch kein vollständiges Urteil über eine Figur erlaubt.",
+          prompt: "Formuliere in drei Sätzen, warum ein einzelnes Verhalten noch kein fertiges Urteil über eine Figur ist.",
           operatorHelp: "Beginne mit einer Aussage, nenne dann eine mögliche Beobachtung und erkläre zuletzt den Zusammenhang.",
           min: 120,
           keywords: ["beobachtung", "situation", "grund", "verhalten", "figur"],
@@ -57,7 +57,7 @@ window.khMContent = {
       id: "figuren",
       nav: "Figurenblick",
       title: "Station 2: Figuren über Beziehungen verstehen",
-      focus: "Du untersuchst, was Figuren füreinander bedeuten und wodurch sich Beziehungen verändern.",
+      focus: "Du schaust, was Figuren füreinander bedeuten und was sich zwischen ihnen verändert.",
       image: "../assets/img/motiv-freundschaft.webp",
       goals: [
         "Figurenrollen aus der Handlung ableiten",
@@ -102,7 +102,7 @@ window.khMContent = {
           keywords: ["daniel", "edgar", "freund", "vertrauen", "verschweig", "konflikt"],
           keywordMin: 3,
           sentenceMin: 3,
-          solution: "Deine Erklärung sollte die bestehende Freundschaft, eine konkrete Belastung und eine mögliche Folge für das Vertrauen miteinander verbinden."
+          solution: "Deine Erklärung verbindet die Freundschaft, eine konkrete Belastung und ihre Folgen für das Vertrauen."
         }
       ]
     },
@@ -204,7 +204,7 @@ window.khMContent = {
       id: "etappe3",
       nav: "Neue Perspektiven",
       title: "Station 5: Ein vorschnelles Bild gerät ins Wanken",
-      focus: "Du beobachtest, wie Daniel seine Sicht auf Alina verändert und welche Gemeinsamkeiten sichtbar werden.",
+      focus: "Du beobachtest, wie sich Daniels Blick auf Alina ändert und was die beiden gemeinsam haben.",
       image: "../assets/img/motiv-zwei-perspektiven.webp",
       goals: [
         "erste Urteile überprüfen",
@@ -292,7 +292,7 @@ window.khMContent = {
           keywords: ["daniel", "misstrau", "thomas", "verdacht", "hinweis", "beweis"],
           keywordMin: 3,
           sentenceMin: 3,
-          solution: "Zeige, welche Vorannahme Daniel mitbringt, wie sie einen Hinweis färbt und warum eine faire Prüfung weitere Möglichkeiten einbeziehen muss."
+          solution: "Zeige, was Daniel schon vorher annimmt, wie das seine Sicht auf einen Hinweis beeinflusst und warum eine faire Prüfung auch andere Möglichkeiten zulassen muss."
         }
       ]
     },
@@ -340,7 +340,7 @@ window.khMContent = {
           keywords: ["einsicht", "folge", "verantwort", "beziehung", "veränder", "daniel"],
           keywordMin: 3,
           sentenceMin: 4,
-          solution: "Unterscheide zwischen dem Erkennen eines Fehlers und der Zeit, die Vertrauen oder Beziehungen für eine Veränderung benötigen."
+          solution: "Achte auf den Unterschied: Einen Fehler zu erkennen geht schnell, Vertrauen wieder aufzubauen braucht Zeit."
         }
       ]
     },
@@ -348,7 +348,7 @@ window.khMContent = {
       id: "themen",
       nav: "Motivlabor",
       title: "Station 8: Motive und Ursachen vernetzen",
-      focus: "Du arbeitest ohne Audiodateien und entwickelst aus Handlungsspuren ein eigenes Motivnetz.",
+      focus: "Du entwickelst aus Handlungsspuren ein eigenes Motivnetz.",
       image: "../assets/img/motiv-skizzenbuch.webp",
       goals: [
         "wiederkehrende Motive erkennen",
@@ -401,7 +401,7 @@ window.khMContent = {
       id: "test",
       nav: "Selbsttest",
       title: "Station 9: Wissen prüfen und übertragen",
-      focus: "Du überprüfst Handlung, Figuren, Motive und deine Fähigkeit, Zusammenhänge zu erklären.",
+      focus: "Du überprüfst, was du über Handlung, Figuren und Motive weißt, und erklärst Zusammenhänge.",
       image: "../assets/img/motiv-wendepunkt.webp",
       goals: [
         "Grundwissen sicher anwenden",

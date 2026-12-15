@@ -1189,7 +1189,7 @@
             <div class="hero-copy">
               <span class="eyebrow">Mindeststandard: wiedergeben, ordnen, sichern</span>
               <h2>Spuren, Beziehungen und Wendepunkte verstehen</h2>
-              <p>Du ordnest die Ausgangslage, überprüfst vorschnelle Urteile und verknüpfst Handlungsschritte mit ihren Folgen. Verschiedene Aufgabenformen helfen dir, Zusammenhänge in eigenen Worten zu sichern.</p>
+              <p>Du ordnest die Ausgangslage, überprüfst vorschnelle Urteile und verknüpfst Handlungsschritte mit ihren Folgen.</p>
  <div class="pill-row">
                 <span class="pill m">15+ M-Aufgaben im Lernteil</span>
                 <span class="pill r">5 R-Aufgaben im Abschlusstest</span>
@@ -1219,7 +1219,7 @@
 
         <section class="section" id="targetOverview">
           <h2>Teillernziele im Mindeststandard</h2>
-          <p class="small-note">Diese Ziele zeigen dir, welche Fähigkeiten du in den neun Stationen Schritt für Schritt aufbaust.</p>
+          <p class="small-note">Diese Ziele zeigen dir, was du in den neun Stationen lernst.</p>
           <ul class="target-list">
             <li><div><strong>Ich erkenne, welche Handlung ein Aufgabenwort verlangt.</strong><span>Schwerpunkt: Station 1</span></div></li>
             <li><div><strong>Ich beschreibe Beziehungen und ihre Veränderungen.</strong><span>Schwerpunkt: Station 2</span></div></li>
@@ -1249,7 +1249,7 @@
 
         <section class="section" id="stampOverview">
           <h2>Deine Stempelkarte</h2>
-          <p class="small-note">Die Kacheln führen von Arbeitsaufträgen und Figurenbeziehungen über zentrale Wendepunkte bis zum Motivlabor und zum Selbsttest.</p>
+          <p class="small-note">Tippe auf eine Kachel, um direkt zu einer Station zu springen.</p>
           <div class="overview-grid" id="stampGrid"></div>
         </section>
 
@@ -1547,7 +1547,7 @@
       if (task.type === "text" || task.type === "cloze") {
         const hintId = `station_hint_${index}`;
         const hint = task.type === "cloze"
-          ? "Lies den vollständigen Satz zunächst als Zusammenhang. Prüfe danach für jede Lücke, welche Wortart und Bedeutung an dieser Stelle gebraucht werden."
+          ? "Lies den ganzen Satz zuerst als Zusammenhang. Prüfe dann für jede Lücke, welche Wortart und welche Bedeutung an diese Stelle passen."
           : "Notiere zuerst deine Kernaussage. Ergänze dann eine passende Handlungsspur und erkläre in einem weiteren Satz, weshalb sie deine Aussage stützt.";
         body += `<div class="hint-wrap"><button class="hint-button" type="button" aria-expanded="false" aria-controls="${hintId}" title="Hinweis anzeigen"><span aria-hidden="true">🙂?</span><span class="sr-only">Hinweis anzeigen</span></button><div class="hint-panel" id="${hintId}" hidden><strong>Denkanstoß:</strong> ${escapeHtml(hint)}</div></div>`;
       }
@@ -1861,8 +1861,8 @@
       30: "Du hast schon einige Inhalte gefunden. Wiederhole nun gezielt Figuren, Ozzy und die erste Leseetappe.",
       40: "Du kommst ins Material hinein. Konzentriere dich als Nächstes auf die Ereignisfolge und die wichtigsten Konflikte.",
       50: "Die Hälfte sitzt schon. Mit etwas Wiederholung kannst du deutlich sicherer werden.",
-      60: "Du bist auf einem guten Weg. Wiederhole noch die Kapitel, bei denen du viele Lösungshinweise gebraucht hast.",
-      70: "Das ist schon solide. Schaue dir noch die offenen Fehler an und prüfe besonders die Zusammenhänge.",
+      60: "Wiederhole die Kapitel, bei denen du viele Lösungshinweise gebraucht hast.",
+      70: "Schaue dir die offenen Fehler an und prüfe besonders die Zusammenhänge.",
       80: "Sehr gut: Du hast den Mindeststandard weitgehend sicher erreicht.",
       90: "Stark: Du bist sehr sicher im Inhalt und kannst schon viele Zusammenhänge herstellen.",
       100: "Ausgezeichnet: Du hast alle Aufgaben sicher gelöst und bist sehr gut vorbereitet."
