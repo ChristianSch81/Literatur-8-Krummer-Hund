@@ -66,7 +66,7 @@
   const completed = new Set(savedDone); let activeId = "overview";
   let exerciseResults = JSON.parse(localStorage.getItem("krummerHundE8ExerciseResults") || "{}");
   let quizResults = JSON.parse(localStorage.getItem("krummerHundE8QuizResults") || "[]");
-  const statisticsCategories=[{id:"grundlagen",label:"Grundlagen"},{id:"belege",label:"Textbelege"},{id:"daniel",label:"Daniel"},{id:"beziehungen",label:"Beziehungen"},{id:"aufbau",label:"Aufbau"},{id:"schreibwerkstatt",label:"Schreibwerkstatt"}];
+  const statisticsCategories=[{id:"grundlagen",label:"Grundlagen"},{id:"belege",label:"Textbelege"},{id:"daniel",label:"Daniel"},{id:"beziehungen",label:"Beziehungen"},{id:"aufbau",label:"Aufbau"},{id:"schreibwerkstatt",label:"Eigene Analyse"}];
   const quizCategoryMap=["grundlagen","belege","grundlagen","beziehungen","daniel","aufbau","daniel","belege","beziehungen"];
   const nav = document.getElementById("stationNav"), grid = document.getElementById("stampGrid"), area = document.getElementById("stationArea");
   const overview = document.getElementById("overview"), targets = document.getElementById("targets"), statistics = document.getElementById("statistics"), stamps = document.getElementById("stamps"), doneBtn = document.getElementById("doneBtn"), statsGrid=document.getElementById("statsGrid"), importStatus=document.getElementById("importStatus");
