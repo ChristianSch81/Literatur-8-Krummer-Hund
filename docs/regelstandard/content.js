@@ -14,7 +14,7 @@ window.khRContent = {
       tasks: [
         {
           type: "assign",
-          title: "Vier Auftragsbausteine",
+          title: "Teile eines Schreibauftrags",
           prompt: "Ordne jedem markierten Teil die Frage zu, die er beantwortet.",
           items: [
             { left: "„Schreibe als Daniel“", answer: "Aus welcher Perspektive?" },
@@ -31,7 +31,7 @@ window.khRContent = {
         },
         {
           type: "multiple",
-          title: "Textnähe vorbereiten",
+          title: "Notizen zur Textstelle",
           prompt: "Welche Notizen helfen, damit ein produktiver Text zur Romanhandlung passt?",
           options: [
             "Wissen der Figur zum gewählten Zeitpunkt",
@@ -81,7 +81,7 @@ window.khRContent = {
         },
         {
           type: "single",
-          title: "Passende Wirkung",
+          title: "Schreibform und Wirkung",
           prompt: "Daniel möchte ungefiltert festhalten, warum ihn sein eigener Wutausbruch erschreckt. Welche Form unterstützt dieses Ziel am besten?",
           options: ["Tagebucheintrag", "formelle E-Mail", "Sachbericht"],
           answer: 0,
@@ -181,7 +181,7 @@ window.khRContent = {
         },
         {
           type: "single",
-          title: "Beziehung statt Bericht",
+          title: "Edgar direkt ansprechen",
           prompt: "Welcher Satz zeigt, dass Daniel Edgar als Freund anspricht?",
           options: [
             "Die Handlung ereignete sich an einem Werktag.",
@@ -217,7 +217,7 @@ window.khRContent = {
     {
       id: "tagebuch",
       nav: "Tagebuch",
-      title: "Station 5: Einen inneren Konflikt hörbar machen",
+      title: "Station 5: Einen inneren Konflikt gestalten",
       focus: "Du hältst Daniels Gedanken direkt fest und lässt Widersprüche stehen. Einen Empfänger gibt es nicht.",
       image: "../assets/img/motiv-wut-ruhe.webp",
       goals: [
@@ -277,7 +277,7 @@ window.khRContent = {
     },
     {
       id: "werkstatt",
-      nav: "Schreibatelier",
+      nav: "Überarbeiten",
       title: "Station 6: Vom Plan zur überarbeiteten Fassung",
       focus: "Du entwickelst aus einer Romansituation einen eigenständigen Figurentext und prüfst seine Stimmigkeit.",
       image: "../assets/img/motiv-daniel-ruecken.webp",
@@ -290,7 +290,7 @@ window.khRContent = {
     },
     {
       id: "test",
-      nav: "Abschlusscheck",
+      nav: "Abschlusstest",
       title: "Station 7: Schreibentscheidungen prüfen",
       focus: "Du zeigst an neuen Beispielen, was du über Textformen, Perspektive und Planung weißt.",
       image: "../assets/img/motiv-wendepunkt.webp",
@@ -335,7 +335,7 @@ window.khRContent = {
         },
         {
           type: "single",
-          title: "Zeitpunktwissen",
+          title: "Zeitliche Stimmigkeit",
           prompt: "Welche Regel hält einen Figurentext zeitlich stimmig?",
           options: [
             "Die Figur nutzt nur Wissen, das sie in der gewählten Situation haben kann.",

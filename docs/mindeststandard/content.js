@@ -3,7 +3,7 @@ window.khMContent = {
     {
       id: "operatoren",
       nav: "Arbeitsaufträge",
-      title: "Station 1: Arbeitsaufträge entschlüsseln",
+      title: "Station 1: Arbeitsaufträge verstehen",
       focus: "Du liest genau, was eine Aufgabe von dir verlangt. Danach planst du deine Antwort.",
       image: "../assets/img/motiv-ermittlung.webp",
       goals: [
@@ -14,7 +14,7 @@ window.khMContent = {
       tasks: [
         {
           type: "assign",
-          title: "Vier verschiedene Denkwege",
+          title: "Aufgabenwörter und Handlungen",
           prompt: "Verbinde jedes Aufgabenwort mit der Handlung, die dazu gehört.",
           items: [
             { left: "nennen", answer: "wichtige Punkte knapp aufzählen" },
@@ -55,7 +55,7 @@ window.khMContent = {
     },
     {
       id: "figuren",
-      nav: "Figurenblick",
+      nav: "Figuren und Beziehungen",
       title: "Station 2: Figuren über Beziehungen verstehen",
       focus: "Du schaust, was Figuren füreinander bedeuten und was sich zwischen ihnen verändert.",
       image: "../assets/img/motiv-freundschaft.webp",
@@ -96,7 +96,7 @@ window.khMContent = {
         },
         {
           type: "text",
-          title: "Nähe und Konflikt zugleich",
+          title: "Nähe und Konflikt",
           prompt: "Erkläre in drei Sätzen, wie Freundschaft bestehen kann, obwohl Vertrauen zeitweise beschädigt ist. Beziehe Daniel und Edgar ein.",
           min: 140,
           keywords: ["daniel", "edgar", "freund", "vertrauen", "verschweig", "konflikt"],
@@ -108,8 +108,8 @@ window.khMContent = {
     },
     {
       id: "etappe1",
-      nav: "Anfangsspuren",
-      title: "Station 3: Verlust setzt die Handlung in Bewegung",
+      nav: "Der Anfang",
+      title: "Station 3: Verlust und Reaktion",
       focus: "Du ordnest die Ausgangslage und erkennst, warum Daniel besonders empfindlich auf Veränderungen reagiert.",
       image: "../assets/img/motiv-erinnerung-hund.webp",
       goals: [
@@ -131,7 +131,7 @@ window.khMContent = {
         },
         {
           type: "single",
-          title: "Mehr als der Verlust eines Haustiers",
+          title: "Die Bedeutung von Ozzys Tod",
           prompt: "Warum trifft Ozzys Tod Daniel besonders tief?",
           options: [
             "Ozzy erinnert ihn an seinen Vater und gab ihm verlässlichen Halt.",
@@ -155,7 +155,7 @@ window.khMContent = {
     },
     {
       id: "etappe2",
-      nav: "Lücken und Folgen",
+      nav: "Erinnerungslücken",
       title: "Station 4: Wenn Erinnerungen fehlen",
       focus: "Du unterscheidest sichere Ereignisse von Vermutungen rund um Party, Erinnerungslücke und Unfall.",
       image: "../assets/img/motiv-spur.webp",
@@ -190,7 +190,7 @@ window.khMContent = {
         },
         {
           type: "text",
-          title: "Unsicherheit als Spannung",
+          title: "Erinnerungslücke und Spannung",
           prompt: "Erkläre in drei Sätzen, weshalb Daniels Erinnerungslücke die Suche nach der Wahrheit erschwert.",
           min: 130,
           keywords: ["erinner", "lücke", "unsicher", "verdacht", "wahrheit", "hinweis"],
@@ -203,7 +203,7 @@ window.khMContent = {
     {
       id: "etappe3",
       nav: "Neue Perspektiven",
-      title: "Station 5: Ein vorschnelles Bild gerät ins Wanken",
+      title: "Station 5: Ein vorschnelles Urteil überprüfen",
       focus: "Du beobachtest, wie sich Daniels Blick auf Alina ändert und was die beiden gemeinsam haben.",
       image: "../assets/img/motiv-zwei-perspektiven.webp",
       goals: [
@@ -238,7 +238,7 @@ window.khMContent = {
         },
         {
           type: "text",
-          title: "Zwei Bilder einer Figur",
+          title: "Erster Eindruck und spätere Wahrnehmung",
           prompt: "Stelle Daniels ersten Eindruck von Alina seiner späteren Wahrnehmung gegenüber. Schreibe mindestens vier Sätze.",
           min: 170,
           keywords: ["alina", "anfang", "später", "verlust", "verletz", "daniel"],
@@ -250,8 +250,8 @@ window.khMContent = {
     },
     {
       id: "etappe4",
-      nav: "Spuren prüfen",
-      title: "Station 6: Verdacht ist noch kein Beweis",
+      nav: "Verdacht und Beweis",
+      title: "Station 6: Hinweise und Beweise unterscheiden",
       focus: "Du ordnest Hinweise und prüfst, wie persönliche Gefühle Daniels Schlussfolgerungen beeinflussen.",
       image: "../assets/img/motiv-ermittlung.webp",
       goals: [
@@ -262,7 +262,7 @@ window.khMContent = {
       tasks: [
         {
           type: "assign",
-          title: "Vom Fund zur Bewertung",
+          title: "Von der Beobachtung zur Schlussfolgerung",
           prompt: "Ordne jedem Denkschritt die passende Funktion zu.",
           items: [
             { left: "Eine Beschädigung fällt auf.", answer: "Beobachtung" },
@@ -286,7 +286,7 @@ window.khMContent = {
         },
         {
           type: "text",
-          title: "Gefühle lenken die Suche",
+          title: "Wie Gefühle die Suche beeinflussen",
           prompt: "Erkläre in drei Sätzen, wie Daniels Misstrauen gegenüber Thomas König seine Bewertung von Spuren beeinflusst.",
           min: 140,
           keywords: ["daniel", "misstrau", "thomas", "verdacht", "hinweis", "beweis"],
@@ -299,7 +299,7 @@ window.khMContent = {
     {
       id: "etappe5",
       nav: "Verantwortung",
-      title: "Station 7: Fehler erkennen und Folgen tragen",
+      title: "Station 7: Fehler und Verantwortung",
       focus: "Du betrachtest, was Daniel über sich lernt und wie Verantwortung Beziehungen verändern kann.",
       image: "../assets/img/motiv-wendepunkt.webp",
       goals: [
@@ -334,7 +334,7 @@ window.khMContent = {
         },
         {
           type: "text",
-          title: "Kein einfacher Schlussstrich",
+          title: "Einsicht als Wendepunkt",
           prompt: "Erkläre in vier Sätzen, weshalb eine Einsicht nicht sofort alle Schäden beseitigt, aber trotzdem einen Wendepunkt bilden kann.",
           min: 170,
           keywords: ["einsicht", "folge", "verantwort", "beziehung", "veränder", "daniel"],
@@ -346,8 +346,8 @@ window.khMContent = {
     },
     {
       id: "themen",
-      nav: "Motivlabor",
-      title: "Station 8: Motive und Ursachen vernetzen",
+      nav: "Motive",
+      title: "Station 8: Motive und Ursachen",
       focus: "Du entwickelst aus Handlungsspuren ein eigenes Motivnetz.",
       image: "../assets/img/motiv-skizzenbuch.webp",
       goals: [
@@ -358,7 +358,7 @@ window.khMContent = {
       tasks: [
         {
           type: "assign",
-          title: "Motive als Bedeutungsträger",
+          title: "Motive und ihre Funktion",
           prompt: "Verbinde jedes Motiv mit einer möglichen Funktion in der Geschichte.",
           items: [
             { left: "leere Leine", answer: "Erinnerung an verlorenen Halt" },
@@ -375,7 +375,7 @@ window.khMContent = {
         },
         {
           type: "multiple",
-          title: "Ein tragfähiges Motivnetz",
+          title: "Verbindungen zwischen Motiven",
           prompt: "Welche Verbindungen gehören in ein gutes Motivnetz?",
           options: [
             "Motiv und passende Handlungssituation",

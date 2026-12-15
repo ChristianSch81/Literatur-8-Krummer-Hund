@@ -1207,7 +1207,7 @@
           <div class="hero-inner">
             <div class="hero-copy">
               <span class="eyebrow">Mindeststandard: wiedergeben, ordnen, sichern</span>
-              <h2>Spuren, Beziehungen und Wendepunkte verstehen</h2>
+              <h2>Handlung, Figuren und Motive verstehen</h2>
               <p>Du ordnest die Ausgangslage, überprüfst vorschnelle Urteile und verknüpfst Handlungsschritte mit ihren Folgen.</p>
  <div class="pill-row">
                 <span class="pill m">15+ M-Aufgaben im Lernteil</span>
@@ -1506,7 +1506,7 @@
         const button = document.createElement("button");
         button.type = "button";
         button.className = "nav-button" + (activeId === station.id ? " active" : "") + (completed.has(station.id) ? " done" : "");
-        button.innerHTML = `<span class="nav-number">${index}</span><span>${escapeHtml(station.nav)}</span><span class="done-mark">OK</span>`;
+        button.innerHTML = `<span class="nav-number">${index + 1}</span><span>${escapeHtml(station.nav)}</span><span class="done-mark">OK</span>`;
         button.addEventListener("click", () => showStation(station.id));
         stationNav.appendChild(button);
       });
@@ -1517,7 +1517,7 @@
         <button class="stamp-card" type="button" data-station="${escapeHtml(station.id)}">
           <img src="${escapeHtml(station.image || "../assets/img/motiv-daniel-ruecken.webp")}" alt="">
           <span class="stamp-body">
-            <strong>${index}. ${escapeHtml(station.nav)}</strong>
+            <strong>${index + 1}. ${escapeHtml(station.nav)}</strong>
             <span>${escapeHtml(station.focus)}</span>
           </span>
         </button>

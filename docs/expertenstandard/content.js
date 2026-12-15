@@ -77,7 +77,7 @@ window.khEContent = {
         },
         {
           type: "multiple",
-          title: "Ein Beleg trägt nur dann",
+          title: "Bedingungen eines Belegs",
           prompt: "Welche Bedingungen sollte ein Beleg erfüllen?",
           options: [
             "Er passt genau zur These.",
@@ -151,7 +151,7 @@ window.khEContent = {
     {
       id: "beziehungen",
       nav: "Beziehungen",
-      title: "Station 4: Figuren im Beziehungsnetz deuten",
+      title: "Station 4: Figuren und ihre Beziehungen",
       focus: "Du untersuchst, welche Rolle die anderen Figuren für Daniels Entwicklung spielen.",
       image: "../assets/img/motiv-freundschaft.webp",
       goals: [
@@ -162,7 +162,7 @@ window.khEContent = {
       tasks: [
         {
           type: "assign",
-          title: "Funktion im Beziehungsnetz",
+          title: "Wirkung auf Daniels Entwicklung",
           prompt: "Welche Wirkung hat die Beziehung auf Daniels Entwicklung?",
           items: [
             { left: "Edgar", answer: "macht die Folgen von Vertrauensbruch sichtbar" },
@@ -179,7 +179,7 @@ window.khEContent = {
         },
         {
           type: "single",
-          title: "Vergleich mit Erkenntniswert",
+          title: "Eine Leitfrage für den Vergleich",
           prompt: "Welche Leitfrage eignet sich für einen strukturierten Vergleich von Daniel und Alina?",
           options: [
             "Welche Figur wird häufiger genannt?",
@@ -191,7 +191,7 @@ window.khEContent = {
         },
         {
           type: "text",
-          title: "Beziehung als Spiegel",
+          title: "Edgars Reaktion und ihre Bedeutung",
           prompt: "Erkläre in mindestens fünf Sätzen, inwiefern Edgars Reaktion Daniel etwas über sein eigenes Verhalten zeigen kann.",
           min: 270,
           keywords: ["edgar", "daniel", "reaktion", "vertrauen", "verschweig", "folge", "spiegel"],
@@ -204,7 +204,7 @@ window.khEContent = {
     {
       id: "aufbau",
       nav: "Struktur",
-      title: "Station 5: Eine Charakterisierung komponieren",
+      title: "Station 5: Eine Charakterisierung aufbauen",
       focus: "Du ordnest Aspekte nach einer Leitidee und gestaltest Übergänge, statt Beobachtungen nur aneinanderzureihen.",
       image: "../assets/img/motiv-wendepunkt.webp",
       goals: [
@@ -251,7 +251,7 @@ window.khEContent = {
     },
     {
       id: "schreibwerkstatt",
-      nav: "Analyseatelier",
+      nav: "Eigene Analyse",
       title: "Station 6: Eine eigene Deutung ausarbeiten",
       focus: "Du planst einen Figurentext, der zu Anlass und Empfänger passt, und prüfst Perspektive, Belege und Wirkung.",
       image: "../assets/img/motiv-skizzenbuch.webp",
@@ -264,8 +264,8 @@ window.khEContent = {
     },
     {
       id: "test",
-      nav: "Abschlusscheck",
-      title: "Station 7: Figurenanalyse auf Belastbarkeit prüfen",
+      nav: "Abschlusstest",
+      title: "Station 7: Figurenanalysen beurteilen",
       focus: "Du bewertest Thesen, Belegketten, Vergleiche und Entwicklungsurteile.",
       image: "../assets/img/motiv-ermittlung.webp",
       goals: [
@@ -346,7 +346,7 @@ window.khEContent = {
         {
           type: "text",
           level: "Anforderungsbereich III",
-          title: "Ein Pauschalurteil aufbrechen",
+          title: "Ein Pauschalurteil überarbeiten",
           prompt: "Überarbeite die Aussage „Daniel ist aggressiv“. Entwickle in mindestens fünf Sätzen eine differenzierte These, die Situation, Ursache, Gegenmerkmal und Folge berücksichtigt.",
           min: 300,
           keywords: ["daniel", "wut", "situation", "verlust", "verletz", "zugleich", "folge", "verantwort"],
